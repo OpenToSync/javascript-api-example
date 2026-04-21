@@ -1,0 +1,15 @@
+{
+  "name": "opentosync-javascript-api-example",
+  "version": "1.0.0",
+  "private": false,
+  "description": "Working JavaScript examples for the OpenToSync API",
+  "type": "module",
+  "scripts": {
+    "list-booking-links": "node opentosync.mjs list-booking-links",
+    "create-booking-link": "node opentosync.mjs create-booking-link",
+    "get-availability": "node opentosync.mjs get-availability",
+    "create-booking": "node opentosync.mjs create-booking",
+    "chat": "node opentosync.mjs chat"
+  },
+  "license": "MIT"
+}
